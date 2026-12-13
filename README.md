@@ -1,36 +1,34 @@
-# Maxwell Irowa — Portfolio
+# Maxwell Irowa · Portfolio
 
-GitHub Pages site featuring:
+Personal site for Maxwell Irowa: AI Engineer, Full-Stack Developer, Healthcare IT.
 
-- **Coursework by CoreMax** — student productivity SaaS ([coremaxsystems.com](https://www.coremaxsystems.com))
-- **SupportBot** — multi-agent e-commerce support (CIS 8045)
-- **SmartRoute** — MySQL + NL→SQL traffic routing (CIS 8040)
+**Live:** https://mirowa1.github.io/Portfolio/
 
-## Live URL
+Static HTML, CSS and vanilla JavaScript with no build step, deployed with GitHub Pages.
 
-After Pages is enabled:
+## Sections
 
-**https://mirowa1.github.io/Portfolio/**
+- **Hero** with headshot, resume download and links
+- **About** and education
+- **Experience** timeline with tech-stack tags
+- **Projects**: Coursework by CoreMax (live at [coremaxsystems.com](https://www.coremaxsystems.com)), SupportBot (four-agent RAG pipeline) and SmartRoute (MySQL + NL-to-SQL), each with problem, build, architecture, results and stack, plus a Healthcare + AI callout
+- **Skills**, **Certifications** and **Contact**
+
+## Structure
+
+```
+index.html            page
+css/styles.css        styles (dark theme, one teal accent)
+js/main.js            nav, scroll reveal, gallery, contact form (mailto)
+images/               screenshots (.webp), headshot, og-image.png, icons
+assets/               Maxwell_Irowa_Resume.pdf
+favicon.svg
+```
 
 ## Local preview
 
-Open `index.html` in a browser, or:
-
 ```bash
-cd Portfolio
 python3 -m http.server 8080
 ```
 
-Then visit http://127.0.0.1:8080
-
-## Screenshots (Coursework by CoreMax)
-
-Five images in `images/` for the CoreMax gallery entry:
-
-| File | Copy from |
-| --- | --- |
-| `coremax-landing.png` | campus-os `demo-assets/01-landing-page.png` |
-| `coremax-settings-connected.png` | campus-os `demo-assets/linkedin-calendar-post/03-settings-connected.png` |
-| `coremax-semester-review.png` | campus-os `demo-assets/04-parsed-semester-review.png` |
-| `coremax-study-guide.png` | campus-os `demo-assets/08-study-guide-generated.png` |
-| `coremax-resume-builder.png` | campus-os `demo-assets/10-resume-builder-template-a.png` |
+Then open http://127.0.0.1:8080
